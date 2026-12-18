@@ -19,7 +19,8 @@ dir
 
 **Explanation:** When this command is executed, CMD displays the names of files and folders present in the current location.
 
-**Practical** **Screenshot:**
+**Practical Screenshot:**
+
 ![Directory Listing](directory-listing.png)
 
 ### 2.2 `cd` – Change Directory
@@ -33,6 +34,10 @@ cd Documents
 
 **Explanation:** Moves the current location into the Documents folder, if that folder exists in the current directory.
 
+**Practical Screenshot:**
+
+![Directory Navigation](directory-navigation.png)
+
 ### 2.3 `cd..` – Move to the Parent Directory
 
 **Purpose:** Moves one level back from the current directory.
@@ -44,6 +49,10 @@ cd..
 
 **Explanation:** If the current location is `C:\Users\HP\Documents`, executing this command takes you to `C:\Users\HP`.
 
+**Practical Screenshot:**
+
+![Directory Navigation](directory-navigation.png)
+
 ### 2.4 `D:` – Switch Drive
 
 **Purpose:** Changes the current drive from one drive to another.
@@ -54,6 +63,10 @@ D:
 ```
 
 **Explanation:** Switches the command-line location to the D drive.
+
+**Practical Screenshot:**
+
+![Drive Navigation](drive-navigation.png)
 
 ### 2.5 `cls` – Clear the Screen
 
@@ -88,6 +101,10 @@ hostname
 
 **Explanation:** Shows the computer's hostname, which can be useful when identifying a system on a network.
 
+**Practical Screenshot:**
+
+![System Information](system-information.png)
+
 ### 2.8 `ver` – Display Windows Version
 
 **Purpose:** Displays the Windows operating system version.
@@ -98,6 +115,10 @@ ver
 ```
 
 **Explanation:** Shows the Windows version information through Command Prompt.
+
+**Practical Screenshot:**
+
+![System Information](system-information.png)
 
 ## 3. Practical Implementation
 
