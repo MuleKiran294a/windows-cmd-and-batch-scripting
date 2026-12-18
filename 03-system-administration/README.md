@@ -16,6 +16,10 @@ In this section, I have practised some useful Windows CMD commands related to sy
 ```cmd
 systeminfo
 ```
+**Practical Screenshot:**
+
+![System Info](system-info.png)
+
 
 ### 2. `hostname` – Display Computer Name
 
@@ -25,6 +29,9 @@ systeminfo
 ```cmd
 hostname
 ```
+**Practical Screenshot:**
+
+![Hostname](hostname.png)
 
 ### 3. `tasklist` – Display Running Processes
 
@@ -34,6 +41,9 @@ hostname
 ```cmd
 tasklist
 ```
+**Practical Screenshot:**
+
+![Running Processes](running-processes.png)
 
 ### 4. `taskkill` – Terminate a Running Process
 
@@ -43,6 +53,9 @@ tasklist
 ```cmd
 taskkill /IM notepad.exe /F
 ```
+**Practical Screenshot:**
+
+![Task Management](task-management.png)
 
 **Note:** This example forcefully closes Notepad. Open Notepad first and save any important work before practising this command.
 
