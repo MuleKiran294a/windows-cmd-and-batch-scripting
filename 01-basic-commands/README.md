@@ -19,6 +19,9 @@ dir
 
 **Explanation:** When this command is executed, CMD displays the names of files and folders present in the current location.
 
+**Practical** **Screenshot:**
+![Directory Listing](directory-listing.png)
+
 ### 2.2 `cd` – Change Directory
 
 **Purpose:** Used to navigate from one directory to another.
