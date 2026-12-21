@@ -16,6 +16,9 @@ In this section, I have practised some commonly used Windows networking commands
 ```cmd
 ipconfig
 ```
+### Practical Screenshot
+
+![IP Configuration](ip-configuration.png)
 
 ### 2. `ipconfig /all` – Display Detailed Network Information
 
@@ -25,6 +28,9 @@ ipconfig
 ```cmd
 ipconfig /all
 ```
+### Practical Screenshot
+
+![Detailed Network Info](detailed-network-info.png)
 
 ### 3. `ping` – Check Network Connectivity
 
@@ -34,6 +40,9 @@ ipconfig /all
 ```cmd
 ping google.com
 ```
+### Practical Screenshot
+
+![Connectivity Test](connectivity-test.png)
 
 ### 4. `tracert` – Trace Network Route
 
@@ -43,6 +52,9 @@ ping google.com
 ```cmd
 tracert google.com
 ```
+### Practical Screenshot
+
+![Network Route](network-route.png)
 
 ### 5. `nslookup` – Check DNS Information
 
@@ -52,6 +64,9 @@ tracert google.com
 ```cmd
 nslookup google.com
 ```
+### Practical Screenshot
+
+![Dns Lookup](dns-lookup.png)
 
 ### 6. `getmac` – Display MAC Address
 
@@ -70,6 +85,9 @@ getmac
 ```cmd
 hostname
 ```
+### Practical Screenshot
+
+![Hostname](hostname.png)
 
 ### 8. `netstat` – Display Network Connections
 
@@ -97,6 +115,8 @@ arp -a
 ```cmd
 ipconfig /flushdns
 ```
+
+**Note:** Screenshots for certain commands have been intentionally omitted to maintain network and device privacy.
 
 ## 3. Practical Implementation
 
