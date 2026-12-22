@@ -39,6 +39,9 @@ echo Welcome to Batch Scripting
 echo Batch file is running
 pause
 ```
+**Practical Screenshot:**
+
+![Hello Batch File](hello-batch-file.png)
 
 ### 4. `cls` – Clear the Screen
 
@@ -63,6 +66,9 @@ set name=Kiran
 echo Hello %name%
 pause
 ```
+**Practical Screenshot:**
+
+![Batch variable](batch-variable.png)
 
 ### 6. `if` – Check a Condition
 
@@ -76,6 +82,9 @@ if /i "%choice%"=="yes" echo You selected Yes
 if /i "%choice%"=="no" echo You selected No
 pause
 ```
+**Practical Screenshot:**
+
+![Batch condition](batch-condition.png)
 
 ### 7. `for` – Repeat Commands
 
@@ -87,6 +96,9 @@ pause
 for %%i in (1 2 3 4 5) do echo Number %%i
 pause
 ```
+**Practical Screenshot:**
+
+![Batch loop](batch-loop.png)
 
 ### 8. `mkdir` – Create a Folder
 
@@ -99,6 +111,9 @@ mkdir PracticeFolder
 echo Folder created successfully
 pause
 ```
+**Practical Screenshot:**
+
+![Folder Automation](folder-automation.png)
 
 ## 3. Practical Implementation
 
