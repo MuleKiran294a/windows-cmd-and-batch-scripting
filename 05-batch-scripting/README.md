@@ -68,7 +68,7 @@ pause
 ```
 **Practical Screenshot:**
 
-![Batch variable](batch-variable.png)
+![Batch variables](batch-variables.png)
 
 ### 6. `if` – Check a Condition
 
